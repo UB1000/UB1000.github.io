@@ -1,4 +1,79 @@
----
-layout: home
-author_profile: true
----
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Uibeom Chun | Driver Behavior &amp; Transportation Safety</title>
+<meta name="description" content="Uibeom Chun studies driver attention, collision warnings and roadway safety at the University of Central Florida.">
+<style>
+*{box-sizing:border-box}body{margin:0;color:#354552;font:17px/1.65 system-ui,sans-serif;--ink:#122e43;--a:#006b68;--line:#dce4e5}
+a{color:var(--a);text-decoration:none}a:hover{text-decoration:underline;text-underline-offset:4px}
+header{border-top:4px solid var(--a);border-bottom:1px solid var(--line);background:white}
+nav,main{width:min(1080px,90%);margin:auto}nav{display:flex;align-items:center;gap:32px;padding:20px 0;font-size:15px;font-weight:550}
+nav a{color:var(--ink)}nav a:first-child{margin-right:auto;font: bold 24px Georgia}
+main{display:grid;grid-template-columns:240px 1fr;gap:7%;padding:56px 0 90px}
+aside{align-self:start;position:sticky;top:28px;font-size:15px}
+img{width:184px;height:206px;object-fit:cover;border-radius:8px;background:white;outline:1px solid var(--line)}
+h1,h2,h3{color:var(--ink);margin:0;line-height:1.24}h1,h2{font:normal 34px/1.25 Georgia,serif}h1{margin:15px 0 4px}h3{font-size:18px;font-weight:630}
+aside p{margin:12px 0}aside a{display:block;padding:3px 0;font-weight:550}
+
+section{scroll-margin:24px}section+section{margin-top:44px}h2{border-bottom:1px solid var(--line);padding-bottom:10px}
+.lead{font:23px/1.5 Georgia;color:var(--ink);margin:20px 0 15px}
+.research{padding:23px 0 0 45px;position:relative}.research span{position:absolute;left:0;color:var(--a);font:21px Georgia}
+.research p{margin:7px 0;font-size:16px}.research a,button{font:600 14px system-ui;color:var(--a)}
+article{font-size:15px;padding:18px 0;border-bottom:1px solid var(--line)}article h3{margin-bottom:6px;font-size:17px;line-height:1.45}em{color:var(--a)}
+button{cursor:pointer;background:white;padding:9px 12px;border:1px solid var(--line);border-radius:5px}button[aria-pressed=true]{color:white;background:var(--a)}
+#filters{display:flex;gap:6px;flex-wrap:wrap;margin:18px 0 4px}
+#experience p{font-size:16px}small{font-size:14px;color:#556774}
+@media(max-width:800px){main{display:block;padding-top:28px}aside{position:static;margin-bottom:32px}img{float:left;margin:0 20px 12px 0;width:116px;height:145px}aside a{display:inline-block;margin-right:12px}aside p{font-size:14px}aside div{clear:both}nav{gap:10px;flex-wrap:wrap;font-size:13px}nav a:first-child{width:100%}h1,h2{font-size:28px}.lead{font-size:21px}.research{padding-left:34px}button{padding:8px}body{font-size:16px}}
+</style></head><body id="home">
+<header><nav><a href="#home">Uibeom Chun</a><a href="#research">Research</a><a href="#publications">Publications</a><a href="#experience">Experience</a><a href="#education">Education</a></nav></header>
+<main><aside><img src="UFD08247-1.jpg" alt="Uibeom Chun"><h1>Uibeom Chun</h1>
+Ph.D. Student in Civil Engineering
+<p>Smart &amp; Safe Transportation Lab<br>University of Central Florida<br>Orlando, Florida</p>
+<div><a href="mailto:chals_3@naver.com">Email</a><a href="https://scholar.google.com/citations?user=AJP8iE8AAAAJ&amp;hl=en">Google Scholar</a><a href="https://www.linkedin.com/in/uibeom-chun-29107a2a9/">LinkedIn</a><a href="https://github.com/UB1000/">GitHub</a></div></aside>
+<div><section><h2>About me</h2>
+<p class="lead">I study how drivers notice and respond to hazards, and how collision warnings can account for differences in driver attention.</p>
+<p>I am a Ph.D. student in Civil Engineering at the University of Central Florida, advised by Dr. Mohamed Abdel-Aty. I combine video and vehicle data from everyday driving with eye-tracking experiments in a driving simulator.</p>
+<p>One question guides much of my work: when a driver looks away from the road, what makes that glance dangerous? I examine what changes on the road during the glance and how much time the driver has to respond.</p></section>
+<section id="research"><h2>Research</h2>
+<div class="research"><span>01</span><h3>Driver attention and collision warnings</h3><p>I compare drivers facing similar levels of risk to study how attention affects their response to forward collision warnings. I also examine whether a driver’s history of distraction helps predict when they will brake.</p><a href="#fcw">Read the study on attention states →</a></div>
+<div class="research"><span>02</span><h3>Visual distraction during car-following</h3><p>I use synchronized cabin and roadway video to relate off-road glances to changes in traffic ahead. My work examines how these glances affect time to collision and braking intensity.</p><a href="#glance">Read the car-following study →</a></div>
+<div class="research"><span>03</span><h3>Road design and driver behavior</h3><p>In a Florida Department of Transportation study with 90 participants, I used eye tracking and simulator data to measure how roadside features influenced gaze, speed and lane position. I also use vision-language models to locate uncommon roadway features and link them to GPS trajectories and crash records.</p><a href="#road">View the simulator paper →</a></div></section>
+<section id="publications"><h2>Publications</h2><div id="filters"><button>Journals (9)</button><button>Conferences (8)</button><button>Under review (1)</button></div>
+<div id="p0"><article><h3>Auditing Event-Level Roadway-Cabin Relations in Dual-Camera Fleet Videos with an Attention-Hazard Mismatch Construction</h3>Wang, C., Abdel-Aty, M., &amp; <strong>Chun, U.</strong> (2026).<br><em>IEEE Transactions on Vehicular Technology </em></article>
+<article id="fcw"><h3>Forward collision warning effects across driver attention state clusters under comparable-risk naturalistic driving conditions</h3><strong>Chun, U.</strong>, Abdel-Aty, M., Garcia, R., &amp; Joo, Y. (2026).<br><em>International Journal of Human–Computer Interaction, 1-16. </em></article>
+<article><h3>Exploring factors influencing speeding patterns with connected vehicle data for road context-sensitive policy implications</h3>Kim, Y., Abdel-Aty, M., &amp; <strong>Chun, U.</strong> (2026).<br><em>Transportation Research Part A: Policy and Practice, 211, 105098. </em></article>
+<article><h3>Comparative safety evaluation of ADAS-equipped electric and gasoline vehicles using real-world crash data</h3>Ding, S., Abdel-Aty, M., &amp; <strong>Chun, U.</strong> (2026).<br><em>Accident Analysis &amp; Prevention, 232, 108537. </em></article>
+<article id="glance"><h3>When does visual distraction become dangerous in car-following? Evidence from naturalistic driving study data with causal inference on time-to-collision and braking intensity</h3><strong>Chun, U.</strong>, Abdel-Aty, M., &amp; Wang, Z. (2026).<br><em>Accident Analysis &amp; Prevention, 228, 108404. </em></article>
+<article><h3>Understanding driver visual distraction and its relationship with speeding: Insights from naturalistic driving data</h3><strong>Chun, U.</strong>, Abdel-Aty, M., &amp; Wang, Z. (2026).<br><em>Transportation Research Part F: Traffic Psychology and Behaviour, 118, 103542. </em></article>
+<article><h3>Analysis of hotspots in and outside school zones: A case study of Seoul</h3><strong>Chun, U.</strong>, Lim, J., &amp; Kim, H. (2024).<br><em>Journal of Advanced Transportation, 2024, Article 6613603, 13 pages. </em></article>
+<article><h3>An analysis of bicycle accidents with respect to spatial heterogeneity</h3><strong>Chun, U.</strong>, Lim, J., Lee, S., et al. (2023).<br><em>Scientific Reports, 13, 21812. </em></article>
+<article><h3>Research on longitudinal slope estimation using digital elevation model</h3>Han, Y., Jung, Y., <strong>Chun, U.</strong>, Kim, Y., &amp; Park, S. H.(2021).<br><em>The Journal of the Korea Institute of Intelligent Transport Systems, 20(6), 84–99.  </em></article>
+</div><div id="p1"><article><h3>Driver Attention Dynamics and Forward Collision Warning Effectiveness During Perception-Response Processes</h3><strong>Chun, U.</strong>, Abdel-Aty, M., Garcia, R. V., &amp; Joo, Y.-J.<br><em>TRB Annual Meeting 2027 · Accepted · TRBAM-27-00645. </em></article>
+<article id="road"><h3>A Driving Simulator Experiment of Drivers’ Response to Roadside Visual Elements Across Suburban and Urban Roadway Environments</h3><strong>Chun, U.</strong>, Kim, Y., &amp; Abdel-Aty, M.<br><em>TRB Annual Meeting 2027 · Accepted · TRBAM-27-03423. </em></article>
+<article><h3>Auditing Pre-Decision Near-Crash Evidence from Dual-Camera Fleet Videos Using Attention-Hazard Mismatch</h3>Wang, C., Abdel-Aty, M., &amp; <strong>Chun, U.</strong><br><em>TRB Annual Meeting 2027 · Accepted · TRBAM-27-01253. </em></article>
+<article><h3>Scalable Discovery and Observational Evaluation of Rare Roadway Features with Human-in-the-Loop Vision-Language Models</h3><strong>Chun, U.</strong>, Joo, Y.-J., Kim, Y., &amp; Abdel-Aty, M.<br><em>TRB Annual Meeting 2027 · Accepted · TRBAM-27-00946</em></article>
+<article><h3>Understanding Driver Visual Distraction and its Relationship with Speeding: Insights from Naturalistic Driving Data</h3><strong>Chun, U.</strong>, Abdel-Aty, M., &amp; Wang, Z.<br><em>TRB Annual Meeting 2027 · Accepted · TRBAM-27-00630. </em></article>
+<article><h3>How Driver Distraction Tendency Shapes the Perception-Response Process and Its Implication for Personalized Forward Collision Warning</h3><strong>Chun, U.</strong>, Kim, Y., &amp; Abdel-Aty, M.<br><em>TRB Annual Meeting 2027 · Accepted · TRBAM-27-00618. </em></article>
+<article><h3>Evaluating the Risk of Driver Distraction in Car-Following Situations: Using Safety Indicators and Causal Forest Analysis</h3><strong>Chun, U.</strong>, Abdel-Aty, M., &amp; Wang, Z.<br><em>TRB Annual Meeting 2026 · Accepted · TRBAM-26-00301. </em></article>
+<article><h3>Identification the Causes of Spatial Heterogeneity in Traffic Accident using Post Analysis: Developing Accident Prediction Model through Segment-based Spatial Analysis</h3><strong>Chun, U.</strong>, Lee, S., Park, S., &amp; Lim, J.<br><em>TRB Annual Meeting 2024 · Accepted · TRBAM-24-01516</em></article>
+</div><div id="p2"><article><h3>An Observational Diagnostic Framework for Identifying Driver-State Heterogeneity in FCW Associations Using Naturalistic Fleet Video</h3>Joo, Y.-J., Abdel-Aty, M., <strong>Chun, U.</strong>, &amp; Garcia, R. V. (2026).<br><em>Under review at IEEE Transactions on Vehicular Technology. </em></article>
+</div>
+</section>
+<section id="experience"><h2>Research experience</h2>
+<p><strong>University of Central Florida</strong> · Graduate Research Assistant<br><small>Fall 2025 – Present</small></p>
+<p><strong>Federal Highway Administration project</strong> · June 2026 – Present<br>I link crash records, roadway geometry and street-level imagery to study how rural road design affects the performance of lane-keeping assistance.</p>
+<p><strong>Florida Department of Transportation project</strong> · Dec 2024 – Dec 2026<br>Evaluation of Drivers’ Speed, Attention, and Vigilance</p>
+<p><strong>The Seoul Institute</strong> · Researcher<br><small>Feb – May 2024</small></p>
+<p><strong>University of Seoul</strong> · Researcher<br><small>Sep – Dec 2023</small></p></section>
+<section id="education"><h2>Education</h2><p><strong>Ph.D. in Civil Engineering</strong> · In progress<br>University of Central Florida, 2024 – Present</p>
+<p><strong>M.S. in Transportation Engineering</strong> · 2023<br>University of Seoul · Advisor: Dr. Soobeom Lee</p>
+<p><strong>B.S. in Transportation Engineering</strong> · 2022<br>University of Seoul · Minor in Data Science</p></section>
+<section><h2>Academic service</h2><p>I review for <em>Accident Analysis &amp; Prevention</em>, <em>Scientific Reports</em>, <em>Transportation Research Interdisciplinary Perspectives</em> and the Transportation Research Board Annual Meeting.</p>
+<p>Treasurer, Korea Transportation American Association · 2024 – Present</p></section>
+</div></main>
+<script>
+const buttons=[...document.querySelectorAll('button')];
+function show(i){buttons.forEach((b,j)=>{b.setAttribute('aria-pressed',i===j);document.getElementById('p'+j).hidden=i!==j})}
+buttons.forEach((b,i)=>b.onclick=()=>show(i));
+function reveal(){const id=location.hash.slice(1);if(['road','fcw','glance'].includes(id)){show(id==='road'?1:0);document.getElementById(id).scrollIntoView()}}
+show(0);window.onhashchange=reveal;document.querySelectorAll('.research a').forEach(a=>a.onclick=()=>setTimeout(reveal,0));reveal()
+</script></body></html>
